@@ -1,1 +1,1 @@
-Welcome to the invzhi.me wiki!
+You can use Docker to deploy your own blog.
